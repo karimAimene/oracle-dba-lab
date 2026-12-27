@@ -1,0 +1,8 @@
+# A throwaway Oracle database for the lab. The passwords are for this local copy only.
+# The full image is needed: the slim one does not include RMAN.
+services:
+  oracle:
+    image: ghcr.io/gvenzl/oracle-free:full-faststart
+    container_name: dba-lab
+    environment:
+      ORACLE_PASSWORD: LabOnly_1
